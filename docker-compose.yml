@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  web:
+    image: nginx:latest
+    container_name: practica6
+    ports:
+      - "8080:80"
+    volumes:
+      - "${PWD}/src:/usr/share/nginx/html"
+    restart: always
